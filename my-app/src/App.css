@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.main {
+  padding: 40px;
+  background: linear-gradient(to bottom, #CEEDFA, #ffffff);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 420px;
+  width: 100%;
+  margin: auto;
+}
+
+.mb-3 {
+    text-align: left;
+}
